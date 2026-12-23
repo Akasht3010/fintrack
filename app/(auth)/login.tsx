@@ -208,6 +208,10 @@ export default function LoginScreen() {
                 )}
               </TouchableOpacity>
 
+              <Text className="text-sm text-center text-amber-700 dark:text-amber-400">
+                Google sign-in is currently not working. We&apos;re working on a fix.
+              </Text>
+
               <TouchableOpacity
                 onPress={() => router.push({ pathname: "/(auth)/signup", params: { identifier: identifierInput } })}
                 disabled={isLoading}
